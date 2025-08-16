@@ -21,7 +21,7 @@ This project is structured for clarity, scalability, and professional polish:
 
 | Module         | Purpose                                                                 |
 |----------------|-------------------------------------------------------------------------|
-| `app.py`       | Main Streamlit app tying all modules together                          |
+| `app.py`       | Main Streamlit app tying all modules together                           |
 | `simulator.py` | Core financial logic: Monte Carlo, growth, drawdown, glide path         |
 | `visuals.py`   | Plotly-powered charts for all simulation outputs                        |
 | `notes.py`     | Generates dynamic Planner’s Notes based on simulation outcomes          |
@@ -30,6 +30,12 @@ Each module is independently testable and designed for easy extension (e.g., add
 
 ---
 
+## 🛠️ Tech Stack
+* Python 3.13.7
+* Streamlit
+* Plotly
+* NumPy / Pandas
+
 ## 📂 Sample Client Case
 
 The app includes a preloaded case for **Sarah Elwood**, a 45-year-old moderate-risk investor targeting retirement at age 65.
@@ -37,3 +43,12 @@ The app includes a preloaded case for **Sarah Elwood**, a 45-year-old moderate-r
 ```csv
 Name,Age,Annual_Income,Annual_Contribution,Retirement_Age,Desired_Retirement_Income,Risk_Tolerance
 Sarah Elwood,45,85000,12000,65,40000,Moderate
+```
+
+## 📂 How to Run Locally
+```
+git clone https://github.com/yourusername/retirement-simulator.git
+cd retirement-simulator
+pip install -r requirements.txt
+streamlit run app.py
+```
