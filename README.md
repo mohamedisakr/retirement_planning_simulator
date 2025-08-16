@@ -1,8 +1,8 @@
 # 📈 Retirement Planning Simulator
 
-A planner-grade, interactive retirement simulation app built with **Streamlit**, designed to showcase financial modeling, Monte Carlo simulation, and user-friendly visualization. Ideal for financial planning professionals and educational use.
+A planner-grade, interactive Retirement Planning Simulator app built with **Streamlit**, designed to showcase financial modeling, glide path allocation, inflation-adjusted projections, Monte Carlo simulation, 
+dynamic Planner's Notes to showcase analytical depth, user-centric design, user-friendly visualization. Ideal for financial planning professionals and educational use.
 
-Designed and deployed a planner-grade Retirement Planning Simulator using Streamlit and Plotly, featuring CSV/manual input, glide path allocation, inflation-adjusted projections, and Monte Carlo simulation; integrated realistic client profiles and dynamic Planner’s Notes to showcase analytical depth and user-centric design.
 ---
 
 ## 🚀 Features
