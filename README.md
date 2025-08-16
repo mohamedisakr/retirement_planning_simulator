@@ -52,3 +52,5 @@ cd retirement-simulator
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+![Retirement Planning Simulator Banner](./banner/RETIREMENT_PLANNING_SIMULATOR.png)
